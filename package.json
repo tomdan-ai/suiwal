@@ -1,0 +1,25 @@
+{
+  "name": "suiwal",
+  "version": "1.0.0",
+  "description": "Decentralized blob storage on Sui using Walrus",
+  "main": "app.js",
+  "scripts": {
+    "start": "http-server . -p 3000",
+    "dev": "http-server . -p 3000 -o"
+  },
+  "keywords": [
+    "sui",
+    "blockchain",
+    "walrus",
+    "decentralized-storage",
+    "web3"
+  ],
+  "author": "tomdan-ai",
+  "license": "MIT",
+  "devDependencies": {
+    "http-server": "^14.1.1"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SuiWal - Blob Storage on Walrus</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>SuiWal - Decentralized Blob Storage</h1>
+        <p>Upload files to Walrus decentralized storage on Sui blockchain</p>
+
+        <div class="upload-section">
+            <h2>Upload Blob</h2>
+            <form id="uploadForm">
+                <div class="form-group">
+                    <label for="fileInput">Select File:</label>
+                    <input type="file" id="fileInput" accept="image/*" required>
+                </div>
+                <div class="form-group">
+                    <label for="blobName">Blob Name:</label>
+                    <input type="text" id="blobName" placeholder="Enter blob name" required>
+                </div>
+                <button type="submit" id="uploadBtn">Upload to Walrus</button>
+            </form>
+        </div>
+
+        <div class="status-section">
+            <h2>Upload Status</h2>
+            <div id="status"></div>
+        </div>
+
+        <div class="blob-list">
+            <h2>Uploaded Blobs</h2>
+            <div id="blobList"></div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/@mysten/sui.js@0.50.1/dist/index.min.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
